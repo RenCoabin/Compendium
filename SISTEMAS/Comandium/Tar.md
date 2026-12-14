@@ -1,4 +1,4 @@
-- ¿Qué es tar?
+f- ¿Qué es tar?
 **Tar** es una herramienta potentísima que permite empaquetar, comprimir, descomprimir y desempaquetar, entre otras funciones en base a 4 factores.
 
 - **Sintaxis**:
